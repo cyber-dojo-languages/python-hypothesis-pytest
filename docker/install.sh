@@ -28,5 +28,5 @@ package_version()
 }
 
 # pytest is already recorded by the python_pytest image this one builds on.
-add_test_framework hypothesis "$(package_version hypothesis)"
+add_test_framework pytest-hypothesis "$(package_version hypothesis)"
 cat /versions.json
